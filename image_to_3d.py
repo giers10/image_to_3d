@@ -9,7 +9,7 @@ from PIL import Image
 UPLOAD_URL = "https://yourwebsite.com/yourtmpimagefolder/secure_upload.php"
 CLEANUP_URL = "https://yourwebsite.com/yourtmpimagefolder/cleanup.php"
 UPLOAD_PASSWORD = "YOUR_PASSWORD_AS_DEFINED_IN_PHP"
-BASE_URL = "https://www.victorgiers.com/generate3d"
+BASE_URL = "https://yourwebsite.com/yourtmpimagefolder"
 MODEL_NAME = "tencent/hunyuan3d-2"
 TIMEOUT = 180  # seconds
 
