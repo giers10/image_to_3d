@@ -1,12 +1,10 @@
 # image_to_3d
 
-**Author:** Unknown
+**Author:** Victor Giers
 
 > ⚠️ **This README.md has been automatically generated using AI and might contain hallucinations or inaccuracies. Please proceed with caution!**
 
 # Image to 3D Converter
-
-**Author:** Unknown
 
 A script for converting images to 3D models using Synexa API.
 
